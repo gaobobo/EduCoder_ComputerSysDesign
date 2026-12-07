@@ -1,0 +1,22 @@
+# Third-party licenses
+
+This repository contains third-party software in addition to the software
+covered by the repository's `LICENSE`. The notices and license texts shipped
+with each component remain applicable; this file is an index, not a replacement
+for those terms.
+
+| Component | Copyright holder | License | Included license text |
+| --- | --- | --- | --- |
+| STM32F1xx HAL Driver | STMicroelectronics | BSD-3-Clause (component terms may specify otherwise) | `resource/**/Drivers/STM32F1xx_HAL_Driver/License.md` or `LICENSE.txt`; see also notices in source files |
+| CMSIS Core and STM32F1 device files | Arm Limited and STMicroelectronics | Apache-2.0 | `resource/**/Drivers/CMSIS/LICENSE.txt` and `resource/**/Drivers/CMSIS/Device/ST/STM32F1xx/License.md` or `LICENSE.txt` |
+| OV-Watch | No-Chicken | GPL-3.0 | `resource/STM32LCD/PRO/Drivers/OV-Watch/LICENSE` |
+| cpp-httplib | yhirose | MIT | `resource/STM32Call/Sim/cpp/cpp-httplib/LICENSE` |
+| Google Test header | Google Inc. | BSD-3-Clause | `resource/STM32Call/Sim/cpp/cpp-httplib/test/gtest/gtest.h` (license notice in header) |
+| xpack | Duowan Inc. | Apache-2.0 | `resource/STM32Call/Sim/cpp/xpack/LICENSE` |
+| RapidJSON | THL A29 Limited (Tencent) and Milo Yip | MIT | `resource/STM32Call/Sim/cpp/xpack/rapidjson/` (license notices in headers) |
+| `msinttypes` portability headers | Alexander Chemeris | BSD-3-Clause | `resource/STM32Call/Sim/cpp/xpack/rapidjson/msinttypes/inttypes.h` (license notice in header) |
+| RapidXML | Marcin Kalicinski | Boost-1.0 or MIT | `resource/STM32Call/Sim/cpp/xpack/rapidxml/license.txt` |
+
+The STM32 and CMSIS components are duplicated in several project directories
+under `resource/`; their original notices and accompanying license files are
+retained alongside those copies.
